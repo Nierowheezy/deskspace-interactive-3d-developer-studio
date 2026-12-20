@@ -1,0 +1,6 @@
+{
+  "name": "DESKSPACE — Interactive 3D Developer Studio",
+  "description": "An immersive, fully interactive 3D developer workspace and architectural portfolio built with Three.js, React Three Fiber, Rapier physics, and Zustand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

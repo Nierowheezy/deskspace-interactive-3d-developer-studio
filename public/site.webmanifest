@@ -1,0 +1,27 @@
+{
+  "name": "Niero's Space — Olabode David | 3D Portfolio",
+  "short_name": "Niero's Space",
+  "description": "Interactive 3D developer studio and portfolio of Olabode Olaniyi David featuring 34+ live builds, VS Code editor, CV, and live Nigerian radio.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0e1013",
+  "theme_color": "#0e1013",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
